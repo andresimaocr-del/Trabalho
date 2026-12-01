@@ -106,7 +106,14 @@ canvas {
 
 .overlay-screen.hidden { display: none; }
 
-.overlay-screen h2 {
+.overlay-screen {
+    margin: 0 0 12px;
+    font-size: clamp(20px, 5vw, 26px);
+    color: #7aff9d;
+    text-shadow: 0 0 16px rgba(104, 255, 129, 0.5);
+}
+
+.overlay-screen.hidden {
     margin: 0 0 12px;
     font-size: clamp(20px, 5vw, 26px);
     color: #ff7a7a;
