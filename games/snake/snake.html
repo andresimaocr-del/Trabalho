@@ -3,50 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arcade - SnakeGame</title>
+    <title>A Cobrinha - Arcade</title>
     <link rel="stylesheet" href="snake.css">
-    <script src="snake.js"></script>
+    
 </head>
 <body>
-
-    <a href="/index.html" class="btn-logo">
-        <img src="/image/logo.png" alt="logoFriv" width="100" height="100">
-    </a>
-
+    <a href="/index.html" class="btn-retornar">Retornar</a>
     <div class="game-container">
-        <b href="/index.html" class="btn-return">Retornar</b>
-
-        <!-- titulo -->
-        <h1>🐍 Snake Game</h1>
+        <h1>🐍 Jogo da Cobrinha</h1>
+        <div class="score-board">Pontuação: <span id="score">0</span></div>
         
-        <!-- Botão de scores -->
-        <button class="btn-score" id="btn-score">scores</button>
-        
-        <!-- mostra o score atual -->
-        <div class="best-score">Best Score: <span id="best-score">0</span></div>
-        
-        <!-- melhor score -->
-        <div class="score-game">score: <span id="score-game">0</span></div>
-
-        <div class="snake-canvas">
-            <canvas id="snake-canvas" width="400" height="400"></canvas>
-
-            <div id="startScreen" class="overScreen">
-                
-                <h1>Comandos para Jogar</h1>
-                <p>use W,A,S,D ou as Setas</p>
-                <button class="btn" id="btn-iniciar">Inicar Game</button>
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <!-- Tela Inicial -->
+            <div id="startScreen" class="overlay-screen">
+                <h2>PRONTO PARA JOGAR?</h2>
+                <p>Use W, A, S, D ou Setas</p>
+                <button class="btn" id="startBtn">INICIAR JOGO</button>
             </div>
 
-            <div id="gameOverScreen" class="overScreen">
-                <h2>Game Over</h2>
-                <p>Sua Pontução: <span id="score-game">0</span></p>
-                <button class="btn" id="btn-restart">Jogar novamente</button>
+            <!-- Tela de Game Over -->
+            <div id="gameOverScreen" class="overlay-screen hidden">
+                <h2>FIM DE JOGO!</h2>
+                <p>Sua pontuação: <span id="finalScore">0</span></p>
+                <button class="btn" id="restartBtn">JOGAR NOVAMENTE</button>
             </div>
         </div>
 
         <div class="instructions">Desvie das paredes e do próprio rabo!</div>
+        <script src="snake.js"></script>
     </div>
-    
 </body>
 </html>
