@@ -162,8 +162,7 @@ function verificarFimDeJogo() {
 function reiniciarVariaveis() {
     cobra = [
         { x: 10, y: 10 },
-        { x: 9, y: 10 },
-        { x: 8, y: 10 }
+        { x: 9, y: 10 }
     ];
     dx = 1; // Começa andando para a direita
     dy = 0;
